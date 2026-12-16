@@ -9,7 +9,7 @@
     "test": "tsc -p tsconfig.json && node --test .test-build/test/*.test.js"
   },
   "dependencies": {
-    "@gyawun/addon-sdk": "github:sheikhhaziq/gyawun_addon_sdk#development"
+    "@gyawun/addon-sdk": "git+https://github.com/sheikhhaziq/gyawun_addon_sdk.git#development"
   },
   "devDependencies": {
     "@types/node": "^26.6.12",
